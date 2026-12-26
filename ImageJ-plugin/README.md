@@ -18,16 +18,13 @@ mvn clean test
 
 # 清理、运行测试并打包
 mvn clean package
+
+# 可选：跳过测试并直接打包
+mvn clean package -DskipTests
 ```
 
 打包成功后，最终插件为 `target/synSPT-2.0.0-SNAPSHOT.jar`。
 `target/original-synSPT-2.0.0-SNAPSHOT.jar` 是合并依赖前的中间产物，请勿安装。
-
-> **当前测试状态**
->
-> `ExportConfig` 默认启用高级输出，但 `ExportConfigTest` 和
-> `DatasetExporterTest` 中各有一项测试仍假定默认关闭。两项断言失败会阻止常规打包。
-> 如仅需检查构建产物，可运行 `mvn clean package -DskipTests`。该命令会跳过测试。
 
 ### 安装到 Fiji/ImageJ
 
