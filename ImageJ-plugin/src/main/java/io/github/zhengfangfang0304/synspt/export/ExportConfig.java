@@ -3,7 +3,7 @@ package io.github.zhengfangfang0304.synspt.export;
 /** Immutable internal selection of default-only or advanced dataset export. */
 public final class ExportConfig {
 
-    public static final boolean DEFAULT_EXPORT_ADVANCED = true;
+    public static final boolean DEFAULT_EXPORT_ADVANCED = false;
 
     private final boolean exportAdvanced;
 
